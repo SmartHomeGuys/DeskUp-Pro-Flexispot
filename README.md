@@ -16,12 +16,12 @@ If your Flexispot standing desk controller has a spare RJ45 port use DeskUp Pro 
 
 DeskUp Pro Flexispot has full integration with Home Assistant.
 
-All the existing functionality of the desk's controller is retained.  Connect the DeskUp Pro Flexispot to Wi-Fi, plug it into your desk controller and control your desk from your smart home system.
+All the existing functionality of the desk's controller is retained. Connect the DeskUp Pro Flexispot to Wi-Fi, plug it into your desk controller and control your desk from your smart home system.
 
 ## There are other Flexispot repositories out there what's different about this one?
 - We pulled together what we thought were the best bits from each into this project.
-- We decided to make this a yaml only version of the code to make it easier for non c++ programmers to understand and change.
-- We added a number of our own features to it such as improving the nudge button so it doesn't move its default of around 4cm which isnt really a nudge but one that can be configured by you to be alot less.
+- We decided to make this a YAML only version of the code to make it easier for non c++ programmers to understand and change.
+- We added a number of our own features to it such as improving the nudge button so it doesn't move its default of around 4cm which isn't really a nudge, but one that can be configured by you to be a lot less.
 - We reused some features from our popular DeskUp Pro RJ12 product and made the UI very similar including being able to configure everything from the UI instead of config (except for setting the device to cm or inches).
 
 <p align="center">
@@ -99,12 +99,12 @@ _If you try the DeskUp Pro Flexispot on a desk not listed in the compatible sect
 
 
 ## Prefer to build one yourself 
-DeskUp Pro Flexispot will always remain open source and in this Github repository you can find:
+DeskUp Pro Flexispot will always remain open source and in this GitHub repository you can find:
 
 - Instructions on how to build/wire up the ESP32.
 - The full source code to control the desk written using reverse engineered desk logic worked out by the community and us.
 - We pulled together from multiple git repos what we thought were the best bits into this project.
-- We decided to make this a yaml only version of the code to make it easier for non c++ programmers to understand and change.
+- We decided to make this a YAML only version of the code to make it easier for non c++ programmers to understand and change.
 - Then added a number of our own features to it and reused some from our popular DeskUp Pro RJ12 product.
 - You will need to use ESPHome Builder in Home Assistant to follow our guide.
 
