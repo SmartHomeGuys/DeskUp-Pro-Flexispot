@@ -25,7 +25,7 @@ All the existing functionality of the desk's controller is retained. Connect the
 - We reused some features from our popular DeskUp Pro RJ12 product and made the UI very similar including being able to configure everything from the UI instead of config (except for setting the device to cm or inches).
 
 <p align="center">
-  <img src="images/DeskUp-Pro-Flexispot-Comingsoon.png" height="400" />
+  <img src="images/DeskUpPro-Flexispot-Device.png" height="500" />
 </p>
 <p align="center">
   <a href="https://smarthomeguys.uk/products/deskup-pro-flexispot" target="_blank"><img src="images/SmartHomeGuys-BuyNowButton-Transparent3.png" height="180px" /></a>
