@@ -25,7 +25,7 @@ esphome:
   name_add_mac_suffix: true
   project:
     name: SmartHomeGuys.DeskUp Pro Flexispot
-    version: "2026.9.12"
+    version: "2027.1.0"
   
   on_boot:
     - priority: -100
@@ -61,13 +61,6 @@ improv_serial:
 # but only allowed if wifi has never been connected before (hardended for RED cyber security requirement)
 improv_ble:
   authorizer: none    # Has to be none since device does not have a physical button
-
-# Use the device ip number to view all the entities in a web page, also provides Rest Api capability.
-# Cant ship devices with web server enabled as it is not secure enough for RED EN 18031-1 compliance
-# web_server:
-#   port: 80
-#   version: 3
-#   ota: false
 
 time:
   - platform: sntp
@@ -642,7 +635,7 @@ button:
   - platform: template
     name: "Child Lock"
     id: "button_desk_childlock"
-    #icon: mdi:arrow-down-bold-circle-outline
+    icon: mdi:lock-open-outline
     on_press:
       then:
         - logger.log: Child Lock Pressed
@@ -664,7 +657,6 @@ button:
     entity_category: diagnostic
     disabled_by_default: false
     device_class: restart
-
 
 # This control is what Google / Alexa etc use to move the desk. Which is why we link this control to the number control for movement and  
 # also because it has a min / max height set which should be what you want your desk to be set to for your normal sit/stand heights.

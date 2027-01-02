@@ -8,7 +8,18 @@ esp32:
   variant: esp32c6
 
 esphome:
+  includes:
+    - <esp_wifi.h>
   on_boot:
+    # Due to the SeeedStudio XIA0 ESP32-C6 not having been tested for Wi-Fi 6 (802.11ax) as part of CE testing under EN 300 328 it has to be disabled in the firmware.
+    # In reality it will have no impact on the functioning of the device it will just show up on routers using the Wi-Fi 4 standard instead of Wi-Fi 6.
+    - priority: 200   # just after the wifi component's setup
+      then:
+        - lambda: |-
+            esp_err_t err = esp_wifi_set_protocol(WIFI_IF_STA, WIFI_PROTOCOL_11B | WIFI_PROTOCOL_11G | WIFI_PROTOCOL_11N);
+            ESP_LOGI("wifi_proto", "set_protocol: %s", esp_err_to_name(err));
+            esp_wifi_disconnect();  // Reconnects to wifi with new settings
+
     - priority: 800
       then:
         - output.turn_off: GPIO03   # enable setting the antenna to internal or external. This activates the RF switch control
